@@ -1,0 +1,4 @@
+# Tree-sitter grammar source for markdown
+repo = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "41ff24a6c775492c543b09228aeb98d1cd2b3a0f"
+src = "tree-sitter-markdown/src"
