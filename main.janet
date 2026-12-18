@@ -19,3 +19,13 @@
             (option/set-local "indent-width" width))})
 
 (keymap/set "ctrl-shift-v" "preview-current-file" :markdown-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
+
+(command/define "markdown-preview"
+  (fn [&]
+    (when-let [buf (buffer/current)
+               path (buffer/path buf)]
+      (preview/open path "markdown"))))
+
+(keymap/set "space c p" "markdown-preview" :markdown-mode)
